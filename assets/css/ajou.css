@@ -1,0 +1,73 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background:  #07080d;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form */
+form{
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Titre */
+form h2{
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Inputs */
+form input{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Focus */
+form input:focus{
+    border-color: #070911;
+    box-shadow: 0 0 5px rgba(6, 7, 14, 0.5);
+}
+
+/* File input */
+input[type="file"]{
+    border: none;
+}
+
+/* Button */
+form button{
+    width: 100%;
+    padding: 12px;
+    background: #080808;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+form button:hover{
+    background: #080809;
+    transform: scale(1.03);
+}
