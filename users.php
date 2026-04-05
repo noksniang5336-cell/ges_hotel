@@ -13,7 +13,7 @@ $res = $conn->query("SELECT * FROM users");
 <html>
 <head>
 <title>Utilisateurs</title>
-<link rel="stylesheet" href="assets/css/dash.css">
+<link rel="stylesheet" href="assets/css/dashs.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 

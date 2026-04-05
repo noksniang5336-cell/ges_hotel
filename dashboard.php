@@ -23,7 +23,7 @@ $totalHotels = $dataHotels['total'];
 <html>
 <head>
 <title>Dashboard</title>
-<link rel="stylesheet" href="assets/css/dash.css">
+<link rel="stylesheet" href="assets/css/dashs.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>

@@ -20,7 +20,7 @@ if(isset($_POST['login'])){
 <html>
 <head>
 <title>Connexion</title>
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 

@@ -2,7 +2,7 @@
 <html>
 <head>
 <title>Mot de passe oublié</title>
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
     <div class="login-box">

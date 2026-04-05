@@ -104,14 +104,20 @@ button:hover{
     color:#c9a212;
     text-decoration:none;
     font-weight: bold; 
+    display: block;
+    text-align: center;
+}
+
+.lien{
     text-align: center;
 }
 
 .lien p{
     margin: 5px 0;
-    text-align: center;
 }
+
 .login-footer p{
     color:#f1efef;
     margin:5px 0;
+    text-align: center;
 }
